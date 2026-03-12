@@ -55,8 +55,23 @@ DLT pipeline with medallion architecture across three Unity Catalog catalogs.
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
-## Sample Data
-Sample data for each table in the data model can be found in the data folder
+## Repo Structure
+```
+cruise-analytics/
+├── data/                                        # Sample outputs (10 rows each)
+├── explorations/
+├── transformations/
+└── README.md
+```
+
+### Notebooks
+- [raw_data_analysis](explorations/raw_data_analysis) — EDA
+- [sample_data_export](explorations/sample_data_export) — Export script for samples
+
+### Pipeline
+- [bookings_pipeline.py](transformations/bookings_pipeline.py) — DLT pipeline definition
+
+
 
 
 ## Key Decisions
