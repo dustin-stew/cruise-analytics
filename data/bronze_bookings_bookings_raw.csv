@@ -1,0 +1,11 @@
+GUEST_NAME,EMAIL_ADDRESS,BOOKING_NUMBER,PHONE_NUM,STREET_ADDRESS,STATE,BOOKING_DATE,DEPARTURE_DATE,_rescued_data,_ingested_at,_source_file
+Mallory Lewis,xhanson@example.com,BOOK000064663,2529235344,9741 Lindsey Trail Apt. 833,New Mexico,2025-03-06,2025-04-28,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+Kenneth Smith,leonarddiane@example.com,BOOK000064664,8674845618,4551 Hansen Parks,Louisiana,2024-04-13,2024-08-26,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+Melissa Curtis,wdowns@example.net,BOOK000064665,2426746899,67468 Joseph Shoal Suite 826,New Hampshire,2023-10-23,2023-11-27,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+Deanna Rodriguez,alison64@example.org,BOOK000064666,423475462,6140 King Fords,Delaware,2025-02-26,2025-06-28,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+Amy Oconnor,hwelch@example.org,BOOK000064667,4585936170,6165 Coleman Fort,Alabama,2023-09-25,2023-10-01,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+David Everett,carmenweaver@example.org,BOOK000064668,5349563061,70560 Jennifer Coves,Oklahoma,2024-12-06,2026-06-09,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+Adam Reid,gscott@example.com,BOOK000064669,5263115683,207 James Knoll Apt. 221,New Mexico,2024-10-03,2024-12-21,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+Amanda Green,nathan03@example.org,BOOK000064670,3750163014,3541 Arthur Courts,Florida,2024-05-02,2024-06-30,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+Joshua Evans,katherineprice@example.org,BOOK000064671,3388837760,81393 Nancy Centers,New York,2023-12-03,2024-01-10,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv
+Matthew Brooks,jdorsey@example.com,BOOK000064672,1251793683,890 Bailey Estate Apt. 462,Louisiana,2023-11-02,2023-12-19,,2026-03-12 21:06:45.630,/Volumes/bronze/event_stream/bookings/data_engineer_viking_assessment.csv

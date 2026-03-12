@@ -1,0 +1,11 @@
+customer_key,guest_name_clean,email_standardized,phone_standardized,phone_is_valid,street_address_clean,state_standardized,total_bookings,first_booking_date,last_booking_date,unique_cruises,avg_days_before_departure,days_since_last_booking,loyalty_segment,recency_segment,customer_value_score
+00019183d7f6d9a8b171e298457489c1d8250f45c3a38d5f1f8c5e102f2b127c,Dylan Davis,morsejeffrey@example.com,5509190503,True,87732 Joseph Ford Apt. 281,WISCONSIN,1,2025-05-19,2025-05-19,1,138.0,297,new,lapsing,0.5
+0003217e728b8b4e9fecbbee8a04f63bc1a6e32874103877142abee463459cf5,Daniel Johns,iholmes@example.org,7347672157,True,1367 Lee Village Apt. 130,NEW HAMPSHIRE,2,2023-11-28,2024-09-10,2,30.0,548,repeat,dormant,0.4
+000645ee2493252fb8aeee3e235d777b4ea2cd842c19e333611414069d17bfc7,Madeline Lopez,marcusanderson@example.org,9209527058,True,73910 Rivera Plain Apt. 034,HAWAII,1,2024-02-09,2024-02-09,1,172.0,762,new,dormant,0.2
+0006d031e2d53f38b20ba1243cfbec7a4144f2f5ba6c454f18a2a6350f1baeef,Stephen Jacobs,alexandersmall@example.org,6996769010,True,603 Fleming Underpass,IOWA,1,2024-02-17,2024-02-17,1,21.0,754,new,dormant,0.2
+0008507f05e16d0ead62e97b4309c51b63dfe33bcc263cf6477a780ca4fab4ee,Christian Elliott,jennifer53@example.com,7832655601,True,085 Laura Cliffs Suite 035,NEW MEXICO,1,2025-04-14,2025-04-14,1,50.0,332,new,lapsing,0.5
+000ac8dd00711fac942a2e42bcd49886bd01b34ca4de9f8c2d6477f886870e9b,Karen Johnson,gomezjason@example.com,1820879857,True,94129 Kimberly Tunnel,MINNESOTA,1,2025-04-13,2025-04-13,1,64.0,333,new,lapsing,0.5
+000ae8e9b2ef0b57a3c4f51eb80caf12509d04f55e45393c2d26442dfbd97814,Michelle Wilson,jeffreyblack@example.com,948895909,False,0252 Emily Underpass,NORTH DAKOTA,2,2024-01-05,2025-03-01,2,186.0,376,repeat,dormant,0.4
+000c08ab3af7cc1ffbca7a6a7c94bbc0e8e3e49323600f5dd193a97984955248,Joshua Bradshaw,mullenbrittany@example.net,7615657313,True,466 Simpson Pass Suite 398,TEXAS,1,2025-01-23,2025-01-23,1,230.0,413,new,dormant,0.2
+000c9c3e416089dd285ab3c161201432cd51899d6a561f9120866b5800a9efef,Michelle Cardenas,mollygraham@example.com,6194104041,True,05592 Mary Lake Apt. 188,WYOMING,1,2024-07-14,2024-07-14,1,132.0,606,new,dormant,0.2
+000e7da71fa104192b04d1eeadc0073948854e8ded45daccbbec54d4e97e470f,Patrick Flynn,rhoffman@example.net,4949536642,True,65639 Powers Mission,WASHINGTON,1,2023-07-25,2023-07-25,1,3.0,961,new,dormant,0.2
